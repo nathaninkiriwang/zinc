@@ -1,0 +1,15 @@
+# Zinc: Zinc Noon (light)
+# sRGB intent values, identical to the VS Code terminal palette.
+[colors]
+foreground = "#5d6473"
+background = "#d1d6dd"
+cursor_bg = "#4e5460"
+cursor_border = "#4e5460"
+cursor_fg = "#d1d6dd"
+selection_bg = "#c8ced6"
+selection_fg = "#454b57"
+ansi = ["#b4bac4", "#7e4a4e", "#6b7280", "#6f653f", "#6b7280", "#6b7280", "#666d7b", "#5d6473"]
+brights = ["#9ba1ac", "#6b3e42", "#565d6b", "#5c5434", "#565d6b", "#565d6b", "#5d6473", "#4e5460"]
+
+[metadata]
+name = "Zinc Noon"

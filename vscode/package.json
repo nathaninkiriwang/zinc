@@ -1,0 +1,51 @@
+{
+  "name": "zinc",
+  "displayName": "Zinc",
+  "description": "Dark, light and super-contrast themes built from one grey ink and no accent at all. Part of the Zinc palette.",
+  "version": "1.0.0",
+  "publisher": "nathaninkiriwang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nathaninkiriwang/zinc"
+  },
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Zinc Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/zinc-night-color-theme.json"
+      },
+      {
+        "label": "Zinc Noon",
+        "uiTheme": "vs",
+        "path": "./themes/zinc-noon-color-theme.json"
+      },
+      {
+        "label": "Zinc Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/zinc-midnight-color-theme.json"
+      }
+    ]
+  },
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#131316",
+    "theme": "dark"
+  },
+  "keywords": [
+    "theme",
+    "dark theme",
+    "light theme",
+    "minimal",
+    "monochrome",
+    "zinc",
+    "grey"
+  ]
+}

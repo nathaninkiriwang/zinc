@@ -1,0 +1,17 @@
+# Zinc: Zinc Midnight (super-contrast dark, Display-P3 compensated)
+# WezTerm does not colour-manage like Chromium apps do, so identical hex renders
+# hotter on wide-gamut displays. These values are hue-shifted so the terminal
+# MATCHES the sRGB intent on a P3 screen. Use the plain scheme on sRGB displays.
+[colors]
+foreground = "#f2f2f5"
+background = "#0c0c0f"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#0c0c0f"
+selection_bg = "#202025"
+selection_fg = "#ffffff"
+ansi = ["#76767e", "#ac7979", "#cdcdd3", "#a79c74", "#cdcdd3", "#cdcdd3", "#f2f2f5", "#fafafa"]
+brights = ["#8f8f97", "#ba8c8d", "#dedee3", "#b6ac85", "#dedee3", "#dedee3", "#fafafa", "#ffffff"]
+
+[metadata]
+name = "Zinc Midnight (P3)"

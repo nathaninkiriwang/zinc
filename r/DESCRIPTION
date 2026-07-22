@@ -1,0 +1,17 @@
+Package: zinctheme
+Type: Package
+Title: Zinc Themes for 'ggplot2'
+Version: 1.0.0
+Author: Nathan Inkiriwang
+Maintainer: Nathan Inkiriwang <jonathan.inkiriwang@gmail.com>
+Description: Matching dark, light and super-contrast themes for 'ggplot2' in
+    one zinc-grey ink family with no accent hue: complete themes, quiet geom
+    defaults, and discrete, sequential and diverging colour scales. Shares its
+    palette with the Zinc ports for 'VS Code', 'WezTerm', 'RStudio' and
+    'Obsidian'.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: ggplot2 (>= 3.5.0), grid, grDevices
+URL: https://github.com/nathaninkiriwang/zinc
+BugReports: https://github.com/nathaninkiriwang/zinc/issues
+RoxygenNote: 7.3.0

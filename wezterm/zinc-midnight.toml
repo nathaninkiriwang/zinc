@@ -1,0 +1,15 @@
+# Zinc: Zinc Midnight (super-contrast dark)
+# sRGB intent values, identical to the VS Code terminal palette.
+[colors]
+foreground = "#f2f2f5"
+background = "#0c0c0f"
+cursor_bg = "#ffffff"
+cursor_border = "#ffffff"
+cursor_fg = "#0c0c0f"
+selection_bg = "#202025"
+selection_fg = "#ffffff"
+ansi = ["#76767f", "#b57678", "#cdcdd4", "#a99c6f", "#cdcdd4", "#cdcdd4", "#f2f2f5", "#fafafa"]
+brights = ["#8f8f98", "#c28a8c", "#dedee4", "#b8ac80", "#dedee4", "#dedee4", "#fafafa", "#ffffff"]
+
+[metadata]
+name = "Zinc Midnight"

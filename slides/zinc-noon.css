@@ -1,0 +1,95 @@
+/* @look zinc-noon */
+/* @ai-hint Monochrome zinc deck gone light and smoked: a gull-slate grey
+   #D1D6DD ground under a slate ink top bar, mid grey text with slate ink
+   #4E5460 carrying headings, emphasis and key numbers. There is no colour
+   accent and nothing glows: the whole ramp sits in a compressed grey range,
+   so hierarchy comes from shade and weight, a step darker to emphasise, a
+   haze toward the ground to support. Roca serif headings tracked tight;
+   Instrument Sans content; monospaced support lines. Flat panels one step
+   lighter than the ground with a 3px slate left edge; filled cards invert to
+   slate panels with pale grey text. Square corners, hairline rules, no pills,
+   no shadows. Prefer two-column slides: argument left, exhibit right. */
+
+/* Zinc Noon (Cloud), from ~/dev/zinc/design-tokens.md. Font tokens match the
+   built-in looks verbatim; the CK faces are embedded only in built-ins, so
+   these stacks resolve to locally installed Roca, Instrument Sans, Dank Mono. */
+:root {
+  --ck-bg: #D1D6DD;
+  --ck-fg: #5D6473;
+  --ck-bright: #4E5460;
+  --ck-accent: #4E5460;
+  --ck-sub: #7A818E;
+  --ck-strong: #4E5460;
+  /* Bar in the strong text ink: a slate rule over the cloud ground, not a block. */
+  --ck-bar: #4E5460;
+  --ck-bar-h: 16px;
+  --ck-muted: #979DA9;
+  --ck-surface: #D7DBE1;
+  --ck-border: #C1C7D0;
+  --ck-title-ink: #4E5460;
+  --ck-title-eyebrow: #979DA9;
+  --ck-title-sub: #7A818E;
+  --ck-title-support: #7A818E;
+  --ck-font-heading: "Roca CK", "Roca", "FSP DEMO - Roca One Rg", "Roca One", "Iowan Old Style", Georgia, serif;
+  --ck-font-body: "Instrument Sans CK", "Instrument Sans", -apple-system, sans-serif;
+  --ck-font-code: "Dank Mono", "Fira Code", "SF Mono", Menlo, monospace;
+  --ck-base-size: 24px;
+  --ck-aspect: 16 / 9;
+  --ck-density-floor: 0.78;
+  --ck-logo: light;
+  /* Must equal --ck-bg exactly: prevents letterbox banding. */
+  --ck-chrome-bg: #D1D6DD;
+}
+
+/* Reading Room structure in zinc: light-weight headings tracked tight, and
+   the paragraph directly under a heading is the subhead slot. */
+.ck-slide { padding: 96px 104px 74px; line-height: 1.3; }
+.ck-slide h1, .ck-slide h2, .ck-slide h3, .ck-slide h4 {
+  font-weight: 400; letter-spacing: -0.07em; line-height: 1.08;
+  margin: 0.6em 0 0.3em;
+}
+.ck-slide h1 { font-size: 2.08em; }
+.ck-slide h2 { font-size: 1.7em; }
+.ck-slide h3 { font-size: 1.3em; }
+.ck-slide h1 + p, .ck-slide h2 + p {
+  font-family: var(--ck-font-heading);
+  font-weight: 400; letter-spacing: -0.04em;
+  font-size: 1.08em; line-height: 1.35;
+  color: var(--ck-sub);
+  margin-top: 0.3em;
+}
+.ck-slide ul, .ck-slide ol { padding-left: 1.15em; }
+.ck-slide li { margin: 0 0 0.29em; line-height: 1.3; }
+.ck-slide li::marker { color: var(--ck-fg); }
+.ck-slide strong { font-weight: 600; color: var(--ck-strong); }
+.ck-slide a { text-decoration: underline; text-underline-offset: 0.18em; text-decoration-color: rgba(78, 84, 96, 0.35); }
+.ck-slide code { background: #C8CED6; border-radius: 0; }
+/* Code blocks inset on the below-ground panel step. */
+.ck-slide pre {
+  font-size: 0.92em; line-height: 1.55; padding: 1.1em 1.4em;
+  border-left-width: 3px; background: #CBD0D8;
+}
+.ck-slide th {
+  font-family: var(--ck-font-code); font-size: 0.6em;
+  letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600;
+}
+.ck-slide .ck-cols .ck-txt h1 { font-size: 2.08em; margin: 0 0 0.5em; }
+
+/* Code reads by shade, weight and slant, never hue. */
+.ck-slide pre .hljs-comment, .ck-slide pre .hljs-quote { color: #979DA9; font-style: italic; }
+.ck-slide pre .hljs-keyword, .ck-slide pre .hljs-title, .ck-slide pre .hljs-attr { color: #4E5460; font-weight: 600; }
+.ck-slide pre .hljs-string { color: #7A818E; }
+
+/* Cards: flat panel on the raised surface tint; the baseline supplies the
+   3px strong left edge via --ck-accent. */
+.ck-slide .card h3, .ck-slide .card h4 { font-size: 1.29em; letter-spacing: -0.05em; }
+.ck-slide .card p { font-size: 0.81em; line-height: 1.34; font-family: var(--ck-font-body); }
+.ck-slide .card .ck-lab { color: #7A818E; }
+.ck-slide .card .ck-tag { color: #7A818E; }
+
+/* Filled cards invert: ink panel, pale grey text. */
+.ck-slide .cards.filled .card { background: #5D6473; border-left-color: #D1D6DD; }
+.ck-slide .cards.filled .card h3, .ck-slide .cards.filled .card h4 { color: #E5E8EC; }
+.ck-slide .cards.filled .card p { color: #D1D6DD; }
+.ck-slide .cards.filled .card .ck-lab { color: #858E9C; }
+.ck-slide .cards.filled .card .ck-tag { border-top-color: #7A818E; color: #858E9C; }

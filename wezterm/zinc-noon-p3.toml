@@ -1,0 +1,17 @@
+# Zinc: Zinc Noon (light, Display-P3 compensated)
+# WezTerm does not colour-manage like Chromium apps do, so identical hex renders
+# hotter on wide-gamut displays. These values are hue-shifted so the terminal
+# MATCHES the sRGB intent on a P3 screen. Use the plain scheme on sRGB displays.
+[colors]
+foreground = "#5e6472"
+background = "#d2d6dc"
+cursor_bg = "#4f545f"
+cursor_border = "#4f545f"
+cursor_fg = "#d2d6dc"
+selection_bg = "#c9ced5"
+selection_fg = "#464b56"
+ansi = ["#b5bac3", "#774c4f", "#6c727f", "#6d6544", "#6c727f", "#6c727f", "#676d7a", "#5e6472"]
+brights = ["#9ca1ab", "#654043", "#575d6a", "#5b5438", "#575d6a", "#575d6a", "#5e6472", "#4f545f"]
+
+[metadata]
+name = "Zinc Noon (P3)"

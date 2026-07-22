@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key><string>Zinc Noon</string>
+	<key>settings</key>
+	<array>
+	<dict>
+		<key>settings</key>
+		<dict>
+			<key>foreground</key><string>#5D6473</string>
+			<key>background</key><string>#D1D6DD</string>
+			<key>caret</key><string>#5D6473</string>
+			<key>selection</key><string>#C8CED6</string>
+			<key>lineHighlight</key><string>#D1D6DD</string>
+			<key>gutterForeground</key><string>#A8ADB7</string>
+		</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Comments</string>
+		<key>scope</key><string>comment, punctuation.definition.comment</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#979DA9</string>
+				<key>fontStyle</key><string>italic</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Strings</string>
+		<key>scope</key><string>string, punctuation.definition.string</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#7A818E</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Docstrings</string>
+		<key>scope</key><string>string.quoted.docstring</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#7A818E</string>
+				<key>fontStyle</key><string>italic</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Numbers and constants</string>
+		<key>scope</key><string>constant.numeric, constant.language, constant.character.escape, variable.other.constant</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#5D6473</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Keywords</string>
+		<key>scope</key><string>keyword, keyword.control, storage.type, storage.modifier</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#4E5460</string>
+				<key>fontStyle</key><string>bold italic</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Operators</string>
+		<key>scope</key><string>keyword.operator</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#7A818E</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Word operators</string>
+		<key>scope</key><string>keyword.operator.logical, keyword.operator.word</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#4E5460</string>
+				<key>fontStyle</key><string>bold italic</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Function definitions</string>
+		<key>scope</key><string>entity.name.function, support.function.magic, meta.function entity.name.function</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#4E5460</string>
+				<key>fontStyle</key><string>bold</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Classes and types</string>
+		<key>scope</key><string>entity.name.type, entity.name.class, entity.other.inherited-class</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#4E5460</string>
+				<key>fontStyle</key><string>bold</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Builtin types</string>
+		<key>scope</key><string>support.type, support.class</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#5D6473</string>
+				<key>fontStyle</key><string>italic</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Builtin functions</string>
+		<key>scope</key><string>support.function</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#5D6473</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Decorators</string>
+		<key>scope</key><string>entity.name.function.decorator, meta.function.decorator, punctuation.definition.decorator</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#4E5460</string>
+				<key>fontStyle</key><string>bold italic</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>self / this</string>
+		<key>scope</key><string>variable.language</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#7A818E</string>
+				<key>fontStyle</key><string>italic</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Punctuation</string>
+		<key>scope</key><string>punctuation, meta.brace</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#7A818E</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Tags</string>
+		<key>scope</key><string>entity.name.tag</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#4E5460</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Attributes</string>
+		<key>scope</key><string>entity.other.attribute-name</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#5D6473</string>
+				<key>fontStyle</key><string>italic</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Headings</string>
+		<key>scope</key><string>markup.heading, entity.name.section</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#4E5460</string>
+				<key>fontStyle</key><string>bold</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Links</string>
+		<key>scope</key><string>markup.underline.link, string.other.link</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#4E5460</string>
+			</dict>
+	</dict>
+	<dict>
+		<key>name</key><string>Invalid</string>
+		<key>scope</key><string>invalid, invalid.illegal</string>
+		<key>settings</key>
+			<dict>
+				<key>foreground</key><string>#7E4A4E</string>
+			</dict>
+	</dict>
+	</array>
+</dict>
+</plist>

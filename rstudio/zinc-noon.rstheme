@@ -1,0 +1,474 @@
+/* rs-theme-name: Zinc Noon */
+/* rs-theme-is-dark: FALSE */
+
+/* Zinc Noon, the light mode of Zinc, monochrome grey sibling of
+   Claret & Chalk. Smoke on Cloud: every ink pulled towards the #D1D6DD
+   ground, a gull-slate grey that never lifts to white.
+   Source of truth: ~/dev/zinc/design-tokens.md
+   Structure derived from chalk-rose.rstheme; every chalk hue is replaced
+   by a zinc grey. Only the Cherry smoke pair, dried cherry and slate
+   gold, breaks monochrome. */
+
+/* ============================== editor ============================== */
+
+/* Dank Mono doesn't flag itself as fixed-pitch, so RStudio's monospace
+   filter hides it from the Editor font picker; bind it here instead.
+   (The size dropdown in Global Options still applies; the family is ours.) */
+.ace_editor,
+.ace_editor_theme,
+.ace_editor .ace_line {
+  font-family: "Dank Mono", Menlo, monospace !important;
+  font-variant-ligatures: common-ligatures contextual;
+}
+
+.ace_editor,
+.rstudio-themes-flat .ace_editor_theme,
+.ace_editor_theme {
+  background-color: #D1D6DD;
+  color: #5D6473;
+}
+
+.ace_gutter {
+  background: #D1D6DD;
+  color: #A8ADB7;
+}
+
+.ace_gutter-active-line {
+  background-color: #D1D6DD;
+  color: #7A818E;
+}
+
+/* the 80-column print margin reads as a stray line: off
+   (the underlying pref is Global Options / Code / Display / Show margin) */
+.ace_print-margin {
+  display: none;
+}
+
+.ace_cursor {
+  color: #5D6473;
+}
+
+.ace_marker-layer .ace_selection {
+  background: #C8CED6;
+}
+
+.ace_marker-layer .ace_active-line {
+  background: rgba(203, 208, 216, 0.6);
+}
+
+.ace_marker-layer .ace_selected-word {
+  background: rgba(200, 206, 214, 0.6);
+  border: 1px solid #868D99;
+}
+
+.ace_marker-layer .ace_bracket {
+  background: rgba(200, 206, 214, 0.6);
+  border: 1px solid #868D99;
+  margin: 0;
+}
+
+.ace_marker-layer .ace_active_debug_line {
+  background: rgba(200, 206, 214, 0.6);
+}
+
+.ace_invisible {
+  color: #C1C7D0;
+}
+
+.ace_indent-guide {
+  box-shadow: inset -1px 0 0 rgba(193, 199, 208, 0.8);
+}
+
+/* ------------------------------ tokens ------------------------------ */
+/* Monochrome syntax: shade + weight + slant carry the grammar.
+   Keywords and functions are strong ink with weight, comments whisper. */
+
+.ace_comment {
+  color: #979DA9;
+  font-style: italic;
+}
+
+.ace_string {
+  color: #7A818E;
+}
+
+.ace_string.ace_regexp {
+  color: #7A818E;
+}
+
+.ace_constant.ace_numeric {
+  color: #5D6473;
+}
+
+.ace_constant.ace_language,
+.ace_constant.ace_language.ace_boolean,
+.ace_constant {
+  color: #5D6473;
+}
+
+.ace_keyword {
+  color: #4E5460;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.ace_keyword.ace_operator {
+  color: #7A818E;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.ace_identifier {
+  color: #5D6473;
+}
+
+.ace_support.ace_function {
+  color: #4E5460;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.ace_support.ace_class,
+.ace_support.ace_type {
+  color: #5D6473;
+  font-style: italic;
+}
+
+.ace_entity.ace_name.ace_function,
+.ace_entity.ace_name.ace_type,
+.ace_entity.ace_name.ace_class {
+  color: #4E5460;
+  font-weight: 700;
+}
+
+.ace_variable.ace_language {
+  color: #7A818E;
+  font-style: italic;
+}
+
+.ace_paren,
+.ace_punctuation {
+  color: #7A818E;
+}
+
+.ace_meta.ace_tag {
+  color: #4E5460;
+}
+
+.ace_entity.ace_other.ace_attribute-name {
+  color: #5D6473;
+  font-style: italic;
+}
+
+.ace_markup.ace_heading,
+.ace_heading {
+  color: #4E5460;
+  font-weight: 700;
+}
+
+.ace_markup.ace_list {
+  color: #4E5460;
+}
+
+.ace_url {
+  color: #4E5460;
+}
+
+.ace_invalid {
+  color: #7E4A4E;
+  background: transparent;
+}
+
+/* code chunks sit one shade below the prose. position:absolute is load-bearing:
+   the marker divs carry inline `top` offsets but no position, so the theme must
+   supply it (all built-in themes do); without it the rects stack at the top */
+.ace_marker-layer .ace_foreign_line {
+  position: absolute;
+  z-index: -1;
+  /* one ramp step below the #D1D6DD ground, the panel shade */
+  background-color: #CBD0D8;
+}
+
+.ace_support.ace_function.ace_codebegin,
+.ace_support.ace_function.ace_codeend {
+  color: #4E5460;
+  font-weight: 700;
+}
+
+/* console */
+.ace_console_error {
+  color: #7E4A4E;
+}
+
+/* terminal pane */
+.terminal,
+.terminal .xterm-viewport {
+  background-color: #D1D6DD;
+  color: #5D6473;
+}
+
+/* ============================== chrome ============================== */
+/* One cloud ground, hairline dividers, bare-text tabs, slate underline. */
+
+/* Dank Mono everywhere. Low specificity on purpose: the icomoon icon font
+   declares itself at [class^="icon-"] specificity and must keep winning. */
+body, body * {
+  font-family: "Dank Mono", "SF Mono", Menlo, monospace !important;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  font-family: 'icomoon' !important;
+}
+
+/* furniture off: main toolbar, per-pane toolbars, pane min/max cluster.
+   GWT positions pane content absolutely, so these leave quiet ground, not holes. */
+.rstheme_toolbarWrapper,
+.rstheme_secondaryToolbar,
+.rstheme_multiPodUtilityTabArea {
+  display: none !important;
+}
+
+/* pane minimize / maximize buttons in the top-right corner */
+[class*="rstudio_panel_min_btn"],
+[class*="rstudio_panel_max_btn"] {
+  display: none !important;
+}
+
+/* source pane status bar (line:col, section, language selector) */
+.gwt-TabLayoutPanelContent > div[style*="bottom: 0px"][style*="height: 16px"] {
+  display: none !important;
+}
+
+/* reclaim the strips GWT reserves for the hidden toolbars: pane content
+   layers keep inline top insets sized for furniture that no longer exists */
+.gwt-TabLayoutPanelContent div:has(> .ace_editor_theme),
+.windowframe div[style*="inset: 46px 0px 16px"],
+.windowframe div[style*="inset: 46px 0px 0px"],
+.windowframe div[style*="inset: 21px 0px 0px"],
+.windowframe div[style*="inset: 22px 0px 0px"],
+.windowframe div[style*="inset: 23px 0px 0px"],
+.windowframe div[style*="inset: 24px 0px 0px"],
+.windowframe div[style*="inset: 25px 0px 0px"],
+.windowframe div[style*="inset: 26px 0px 0px"] {
+  inset: 0px !important;
+}
+
+/* links and Files/Packages listings: strong ink, never GWT hyperlink blue */
+a, a:visited {
+  color: #4E5460 !important;
+}
+
+.windowframe td span {
+  color: inherit !important;
+}
+
+/* doc-tab file icons and close buttons appear only on hover */
+.gwt-TabLayoutPanelTab img {
+  display: none !important;
+}
+
+.gwt-TabLayoutPanelTab:hover img {
+  display: inline-block !important;
+}
+
+body,
+.rstudio-themes-default,
+#rstudio_container,
+.rstudio-themes-background,
+.gwt-TabLayoutPanel,
+.gwt-TabLayoutPanelContent {
+  background-color: #D1D6DD !important;
+}
+
+.rstudio-themes-border,
+.windowframe {
+  border-color: #C1C7D0 !important;
+}
+
+/* tab strips */
+.gwt-TabLayoutPanelTabs {
+  background-color: #D1D6DD !important;
+  background-image: none !important;
+  box-shadow: inset 0 -1px 0 #C1C7D0 !important;
+  border: none !important;
+}
+
+.gwt-TabLayoutPanelTab {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.gwt-TabLayoutPanelTab .rstheme_tabLayoutCenter {
+  background: none !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #A8ADB7 !important;
+}
+
+.gwt-TabLayoutPanelTab-selected .rstheme_tabLayoutCenter {
+  color: #7A818E !important;
+  box-shadow: inset 0 -2px 0 #868D99 !important;
+}
+
+/* pane splitters vanish into the ground (high specificity: RStudio's own
+   flat-theme rule paints them silver and outguns a bare class selector) */
+.rstudio-themes-scrollbars.rstudio-themes-default .gwt-SplitLayoutPanel-HDragger,
+.rstudio-themes-scrollbars.rstudio-themes-default .gwt-SplitLayoutPanel-VDragger,
+body .rstudio-themes-default .gwt-SplitLayoutPanel-HDragger,
+body .rstudio-themes-default .gwt-SplitLayoutPanel-VDragger,
+.gwt-SplitLayoutPanel-HDragger,
+.gwt-SplitLayoutPanel-VDragger {
+  background-color: #D1D6DD !important;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* data grid headers (Files pane etc): cloud, muted ink, one hairline */
+th.dataGridHeader,
+.dataGridHeader {
+  background: #D1D6DD !important;
+  background-image: none !important;
+  color: #979DA9 !important;
+  border: none !important;
+  box-shadow: inset 0 -1px 0 #C1C7D0 !important;
+  font-weight: 400 !important;
+}
+
+.dataGridHeader img {
+  filter: grayscale(1) opacity(0.5);
+}
+
+/* environment disclosure toggles: monochrome, not GWT blue */
+.windowframe td input[type="image"] {
+  filter: grayscale(1) opacity(0.45);
+}
+
+/* files listing: text only, no folder/file icons; themed checkboxes */
+.windowframe tr > td:nth-child(2) img {
+  display: none !important;
+}
+
+.windowframe input[type="checkbox"] {
+  display: none !important;
+}
+
+/* collapse the files listing's checkbox + icon columns (30px / 26px) */
+.windowframe table col[style*="width: 30px"],
+.windowframe table col[style*="width: 26px"] {
+  width: 0px !important;
+}
+
+/* anonymous pane-frame borders follow the theme */
+.windowframe div:not([class]) {
+  border-color: #C1C7D0 !important;
+}
+
+/* minimal project title bar. The element is injected by the Electron patch
+   under the historical id #claret-titlebar (its inline style is display:none);
+   the id is load-bearing, so it keeps its name here. */
+#claret-titlebar {
+  display: flex !important;
+  background: #D1D6DD;
+  color: #979DA9;
+  font-size: 11px;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  box-shadow: inset 0 -1px 0 #C1C7D0;
+  -webkit-app-region: drag;
+}
+
+#rstudio_container {
+  top: 26px !important;
+}
+
+/* frameless window (patched Electron main): tab strips double as drag handles */
+.gwt-TabLayoutPanelTabs {
+  -webkit-app-region: drag;
+}
+
+.gwt-TabLayoutPanelTabs .gwt-TabLayoutPanelTab {
+  -webkit-app-region: no-drag;
+}
+
+/* autocomplete list + help tooltips: zinc cards (inner classes are
+   GWT-obfuscated; container, text and icons are what we can reach) */
+.ace_tooltip,
+.ace_doc-tooltip {
+  background: #CBD0D8 !important;
+  color: #5D6473 !important;
+  border: 1px solid #C1C7D0 !important;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px -18px rgba(93, 100, 115, 0.4);
+  font-family: "Dank Mono", Menlo, monospace !important;
+}
+
+.gwt-PopupPanel > div {
+  background-color: #CBD0D8 !important;
+  border: 1px solid #C1C7D0 !important;
+}
+
+.gwt-PopupPanel td {
+  color: #5D6473 !important;
+}
+
+.gwt-PopupPanel img {
+  filter: grayscale(1) opacity(0.6);
+}
+
+/* context + dropdown menus: flat zinc cards, no chrome */
+.gwt-PopupPanel,
+.gwt-MenuBarPopup {
+  background: transparent !important;
+  border: none !important;
+}
+
+.gwt-MenuBarPopup [class^="menuPopup"],
+.gwt-MenuBarPopup [class*=" menuPopup"] {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.gwt-PopupPanel .popupContent,
+.gwt-MenuBarPopup .menuPopupMiddleCenter {
+  background: #CBD0D8 !important;
+  border: 1px solid #C1C7D0 !important;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px -18px rgba(93, 100, 115, 0.4) !important;
+  padding: 4px 0 !important;
+}
+
+.gwt-MenuBar {
+  background: transparent !important;
+  border: none !important;
+}
+
+.gwt-MenuItem {
+  background: transparent !important;
+  color: #7A818E !important;
+  padding: 5px 16px !important;
+}
+
+.gwt-MenuItem-selected {
+  background: #C8CED6 !important;
+  color: #5D6473 !important;
+}
+
+/* no scrollbars at all: trackpad scrolling only */
+.rstudio-themes-scrollbars ::-webkit-scrollbar,
+.rstudio-themes-default ::-webkit-scrollbar,
+::-webkit-scrollbar {
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+.ace_scrollbar {
+  background: transparent !important;
+}
