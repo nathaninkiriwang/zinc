@@ -97,7 +97,7 @@ The specimens above are rendered straight from the theme values; a Midnight ggpl
 
 ## Fonts
 
-The specimens use [Dank Mono](https://philpl.gumroad.com/l/dank-mono), a commercial face that is **not** included. Every port declares graceful fallbacks; the system works with any monospaced font.
+The specimens use [Dank Mono](https://philpl.gumroad.com/l/dank-mono), a commercial face that is **not** included; every port declares graceful fallbacks and the system works with any monospaced font. The identity itself, the wordmark, tile and labels in the banners, is set in [Chivo](https://fonts.google.com/specimen/Chivo) and [Fragment Mono](https://fonts.google.com/specimen/Fragment+Mono), both Open Font License, shipped as outlines in the SVGs.
 
 ## Relation to Claret & Chalk
 
